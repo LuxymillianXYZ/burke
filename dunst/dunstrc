@@ -1,0 +1,60 @@
+# ==============================================================================
+# DUNST MINIMALIST GRUVBOX CONFIG
+# ==============================================================================
+
+[global]
+    # Positioning
+    monitor = 0
+    follow = mouse
+    geometry = "300x5-20+45" # Width x Height - Offset X + Offset Y
+    indicate_hidden = yes
+    shrink = no
+    
+    # Minimal Layout Structure
+    notification_height = 0
+    margin = 0
+    padding = 10
+    horizontal_padding = 12
+    text_icon_padding = 0
+    frame_width = 2
+    separator_height = 2
+    
+    # Text Typography (Matching Qtile & Alacritty)
+    font = Maple Mono NF 10
+    line_height = 0
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    show_age_threshold = 60
+    word_wrap = yes
+    ignore_newline = no
+    stack_duplicates = true
+    hide_duplicate_count = false
+    
+    # Control
+    show_indicators = no
+    icon_position = off # Completely text-driven, no icon bloat
+    sticky_history = no
+    history_length = 20
+    always_run_script = true
+    corner_radius = 0
+
+# ------------------------------------------------------------------------------
+# Gruvbox Colors (Matching your wall1.png scheme)
+# ------------------------------------------------------------------------------
+[urgency_low]
+    background = "#282828"
+    foreground = "#928374" # Muted text_dim
+    frame_color = "#fe8019"
+    timeout = 4
+
+[urgency_normal]
+    background = "#282828"
+    foreground = "#ebdbb2" # Moon_light cream text
+    frame_color = "#d65d0e" # Orange accent border
+    timeout = 6
+
+[urgency_critical]
+    background = "#282828"
+    foreground = "#fbf1c7"
+    frame_color = "#cc241d" # Gruvbox Red for system alerts
+    timeout = 0
